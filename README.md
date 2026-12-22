@@ -110,7 +110,6 @@ The total is about two hours on a Colab CPU runtime. To reproduce the figures wi
 
 - The PPO implementation follows the single-file design of [CleanRL](https://github.com/vwxyzjn/cleanrl) `ppo.py` (Huang et al., 2022). It was rewritten for this project rather than copied.
 - Environments: [MiniGrid](https://github.com/Farama-Foundation/Minigrid) (Chevalier-Boisvert et al., 2023).
-- Parts of the code and report were drafted with the help of an AI assistant (Claude). All code was reviewed, run and verified by the author, and all reported numbers come from the author's own runs.
 
 ## References
 
