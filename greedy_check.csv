@@ -1,0 +1,13 @@
+env,mode,seed,sampled_length,greedy_success,greedy_length
+DoorKey-5x5-v0,potential,0,21.66,0.08,230.82
+DoorKey-5x5-v0,potential,1,17.1,0.08,230.82
+DoorKey-5x5-v0,potential,2,14.68,0.98,17.98
+DoorKey-5x5-v0,sparse,0,13.26,0.8,59.58
+DoorKey-5x5-v0,sparse,1,12.2,1.0,11.86
+DoorKey-5x5-v0,sparse,2,12.04,1.0,11.86
+Empty-16x16-v0,potential,0,36.38,1.0,27.0
+Empty-16x16-v0,potential,1,39.6,1.0,30.0
+Empty-16x16-v0,potential,2,38.76,1.0,30.0
+Empty-16x16-v0,sparse,0,28.04,1.0,28.0
+Empty-16x16-v0,sparse,1,27.04,1.0,27.0
+Empty-16x16-v0,sparse,2,28.02,1.0,28.0
