@@ -1,0 +1,9 @@
+minigrid>=3.0
+gymnasium>=1.0
+torch>=2.0
+numpy
+pandas
+matplotlib
+imageio
+scipy
+jupyter
